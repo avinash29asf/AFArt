@@ -186,5 +186,31 @@ const sketches = [
         type: "Original",
         available: true,
         featured: true
+    },
+    {
+        id: 14,
+        title: "Countryside Cottage Sketch",
+        description: "A5 size serene hand-drawn pencil sketch of a countryside cottage scene - a charming tiled-roof house beside a stone footbridge over a gentle stream, framed by tall pines and soft rural greenery. Rich graphite tones and fine cross-hatched detailing on premium paper. Unframed original, perfect for nature lovers and rustic home decor.",
+        image: "countryside-cottage-pencil-sketch.jpg",
+        price: 1299,
+        size: "A5",
+        category: "Landscape",
+        date: "2026-10-11",
+        type: "Original",
+        available: true,
+        featured: true
+    },
+    {
+        id: 15,
+        title: "Apple and Mirror Sketch",
+        description: "A5 size creative hand-drawn pencil sketch of a bitten apple beside a round mirror - the mirror reflects a perfect whole apple while the real one shows a bite, a thoughtful play of reality and reflection. Fine graphite shading and realistic texture on premium paper. Unframed original, perfect for art lovers, gifting and modern decor.",
+        image: "apple-and-mirror-pencil-sketch.jpg",
+        price: 1299,
+        size: "A5",
+        category: "Still Life",
+        date: "2026-10-11",
+        type: "Original",
+        available: true,
+        featured: true
     }
 ];
