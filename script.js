@@ -413,7 +413,7 @@ function renderDetails() {
     el.innerHTML = `
     <div class="sketch-detail-layout">
       <div class="sketch-detail-img">
-        <img src="${s.image}" alt="${escapeAttr(s.title)} by A F Art" title="${escapeAttr(s.title)} by A F Art" style="width:100%;border-radius:var(--radius);box-shadow:var(--shadow-lg);">
+        <img src="${s.image}" alt="${escapeAttr(s.title)} by A F Art" title="${escapeAttr(s.title)} by A F Art" style="width:100%;height:auto;max-height:60vh;object-fit:contain;border-radius:var(--radius);box-shadow:var(--shadow-lg);display:block;margin:0 auto;">
       </div>
       <div class="sketch-detail-info">
         <span class="section-label">${escapeHtml(s.category)} Sketch</span>
