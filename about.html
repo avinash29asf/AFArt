@@ -1631,7 +1631,45 @@ document.querySelectorAll('.nav-btn').forEach(btn => {
   <div class="afart-modal-content">
     <button class="modal-close" onclick="closeCheckout()" aria-label="Close">&times;</button>
     <h3>Complete Your Order</h3>
-    <p style="color:var(--text-muted);margin:6px 0 18px;">Your order will be confirmed on WhatsApp. Fill in your delivery details below.</p>
+    <p style="color:var(--text-muted);margin:6px 0 18px;">Your order will be confirmed. Choose a payment method below.</p>
+    
+    <div class="payment-methods" style="margin:20px 0;">
+      <h4 style="color:var(--muted);font-size:0.85rem;margin-bottom:12px;">Payment Method</h4>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+        <label style="background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:12px;cursor:pointer;">
+          <input type="radio" name="payment-method" value="upi" checked style="display:none;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <i class="fab fa-whatsapp" style="color:#25d366;font-size:1.2rem;"></i>
+            <span>WhatsApp Payment</span>
+          </div>
+          <small style="color:var(--muted);font-size:0.75rem;">Pay via UPI or link</small>
+        </label>
+        <label style="background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:12px;cursor:pointer;">
+          <input type="radio" name="payment-method" value="card" style="display:none;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <i class="fas fa-credit-card" style="color:#ff7a00;font-size:1.2rem;"></i>
+            <span>Card Payment</span>
+          </div>
+          <small style="color:var(--muted);font-size:0.75rem;">Debit/Credit Card</small>
+        </label>
+        <label style="background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:12px;cursor:pointer;">
+          <input type="radio" name="payment-method" value="netbanking" style="display:none;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <i class="fas fa-bank" style="color:#10b981;font-size:1.2rem;"></i>
+            <span>Net Banking</span>
+          </div>
+          <small style="color:var(--muted);font-size:0.75rem;">Bank Transfer</small>
+        </label>
+        <label style="background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:12px;cursor:pointer;">
+          <input type="radio" name="payment-method" value="wallet" style="display:none;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <i class="fas fa-wallet" style="color:#8b5cf6;font-size:1.2rem;"></i>
+            <span>PayPal/Wallet</span>
+          </div>
+          <small style="color:var(--muted);font-size:0.75rem;">Pay via PayPal</small>
+        </label>
+      </div>
+    </div>
     <form onsubmit="event.preventDefault(); placeOrder();">
       <input id="orderName" type="text" placeholder="Full Name" required class="afart-input">
       <input id="orderMobile" type="tel" placeholder="Mobile Number" required class="afart-input">
