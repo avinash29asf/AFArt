@@ -420,5 +420,85 @@ const sketches = [
         type: "Original",
         available: true,
         featured: true
+    },
+
+    {
+
+        id: 32,
+
+        title: "Elephant Sketch",
+
+        description: "A5 size majestic elephant portrait in detailed graphite - captured with gentle expression, curved tusks and intricate ear texture. Unframed original, ideal for animal lovers and home decor.",
+
+        image: "Elephant.jpeg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Animal",
+
+        date: "2026-10-31",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
+    },
+
+
+    {
+
+        id: 33,
+
+        title: "Lion Sketch",
+
+        description: "A5 size noble lion portrait in striking graphite - flowing mane, intense gaze and regal character. Unframed original, perfect for wildlife enthusiasts and statement decor.",
+
+        image: "lion.jpeg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Animal",
+
+        date: "2026-10-31",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
+    },
+
+
+    {
+
+        id: 34,
+
+        title: "Removed",
+
+        description: "Removed",
+
+        image: "removed.jpg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Landscape",
+
+        date: "2026-10-31",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
     }
 ];
