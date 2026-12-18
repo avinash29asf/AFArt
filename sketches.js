@@ -478,13 +478,39 @@ const sketches = [
 
     {
 
-        id: 34,
+        id: 35,
 
-        title: "Removed",
+        title: "Anjani and Little Hanuman Sketch",
 
-        description: "Removed",
+        description: "A5 size heart-warming pencil sketch of Anjani with little Hanuman - divine mother and child bond captured in soft graphite tones. Unframed original, ideal for pooja room and gifting.",
 
-        image: "removed.jpg",
+        image: "Anjani and Little Hanuman.jpeg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Portrait",
+
+        date: "2026-12-18",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
+    },
+
+    {
+
+        id: 36,
+
+        title: "Chasing the Sun Sketch",
+
+        description: "A5 size vibrant pencil sketch capturing the essence of chasing the sun - warm tones, dynamic composition and uplifting energy. Unframed original, perfect for home decor and motivation.",
+
+        image: "Chasing the Sun.jpeg",
 
         price: 5000,
 
@@ -492,7 +518,189 @@ const sketches = [
 
         category: "Landscape",
 
-        date: "2026-10-31",
+        date: "2026-12-18",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
+    },
+
+    {
+
+        id: 37,
+
+        title: "Devotion and Strength Sketch",
+
+        description: "A5 size powerful pencil sketch depicting devotion and strength - bold lines, deep shading and inspiring character. Unframed original, ideal for those who value resilience and faith.",
+
+        image: "Devotion and Strength.jpeg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Portrait",
+
+        date: "2026-12-18",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
+    },
+
+    {
+
+        id: 38,
+
+        title: "Divine Embrace Sketch",
+
+        description: "A5 size serene pencil sketch of divine embrace - soft graphite shading, peaceful expressions and spiritual warmth. Unframed original, perfect for meditation room and gifting.",
+
+        image: "Divine Embrace.jpeg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Portrait",
+
+        date: "2026-12-18",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
+    },
+
+    {
+
+        id: 39,
+
+        title: "Lord Venkateswara Sketch",
+
+        description: "A5 size divine pencil sketch of Lord Venkateswara - detailed traditional iconography, sacred symbols and spiritual grace. Unframed original, ideal for pooja room and devotees.",
+
+        image: "Lord Venkateswara.jpeg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Portrait",
+
+        date: "2026-12-18",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
+    },
+
+    {
+
+        id: 40,
+
+        title: "Mahadev in Stillness Sketch",
+
+        description: "A5 size powerful pencil sketch of Mahadev in stillness - meditative pose, trishul detailing and calm spiritual energy. Unframed original, perfect for Shiva devotees and home decor.",
+
+        image: "Mahadev in Stillness.jpeg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Portrait",
+
+        date: "2026-12-18",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
+    },
+
+    {
+
+        id: 41,
+
+        title: "Solitude on the Edge Sketch",
+
+        description: "A5 size contemplative pencil sketch of solitude on the edge - moody atmosphere, dramatic composition and introspective mood. Unframed original, ideal for art lovers and statement decor.",
+
+        image: "Solitude on the Edge.jpeg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Landscape",
+
+        date: "2026-12-18",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
+    },
+
+    {
+
+        id: 42,
+
+        title: "The Strike of the Vajra Sketch",
+
+        description: "A5 size dynamic pencil sketch of the strike of the Vajra - powerful imagery, bold strokes and mythological energy. Unframed original, perfect for mythology enthusiasts and strong decor.",
+
+        image: "The Strike of the Vajra.jpeg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Portrait",
+
+        date: "2026-12-18",
+
+        type: "Original",
+
+        available: true,
+
+        featured: true
+
+    },
+
+    {
+
+        id: 43,
+
+        title: "Untamed Strength Sketch",
+
+        description: "A5 size fierce pencil sketch of untamed strength - raw energy, powerful subject and intense shading. Unframed original, ideal for those who admire power and courage.",
+
+        image: "Untamed Strength.jpeg",
+
+        price: 5000,
+
+        size: "A5",
+
+        category: "Portrait",
+
+        date: "2026-12-18",
 
         type: "Original",
 
@@ -501,4 +709,5 @@ const sketches = [
         featured: true
 
     }
+
 ];
